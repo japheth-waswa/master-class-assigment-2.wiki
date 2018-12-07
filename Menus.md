@@ -4,9 +4,9 @@ This API endpoint returns all menu items.
 
 ## 1. Endpoint
 
-```menus```
+```menus``` (Endpoint)
 
-```GET```
+```GET``` (Method)
 
 Returns all menu items
 
