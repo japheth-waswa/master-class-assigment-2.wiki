@@ -1,0 +1,53 @@
+## Introduction
+
+This API endpoint returns all menu items.
+
+## 1. Endpoint
+
+```menus```
+
+```GET```
+
+Returns all menu items
+
+**Headers**
+
+```token``` Please refer [here](Tokens)  on how to create a token
+
+**Required parameters**
+
+```email```
+
+**Optinal parameters**
+
+```NONE```
+
+**Request success**
+
+Status code: ```200```
+
+```javascript
+[
+    {
+        "productid": "1-2-3-4-5",
+        "productname": "French Bed Pizza"
+    },
+    {
+        "productid": "2-3-4-5-1",
+        "productname": "Baked Ziti Pizza"
+    },
+    {
+        "productid": "3-4-5-1-2",
+        "productname": "Grandma Slice Pizza"
+    },
+    {
+        "productid": "4-5-1-2-3",
+        "productname": "New York Slice Pizza"
+    },
+    {
+        "productid": "5-1-2-3-4",
+        "productname": "Chicago Pizza"
+    }
+]
+```
+
