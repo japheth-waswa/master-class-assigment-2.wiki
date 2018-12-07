@@ -5,9 +5,9 @@ Before using this endpoint atleast one user must have been created.
 
 ## 1. Endpoint
 
-```tokens```
+```tokens``` (Endpoint)
 
-```POST```
+```POST``` (Method)
 
 Creates a token for a user session.
    
@@ -17,9 +17,9 @@ Creates a token for a user session.
 
 **Required parameters**
 
-```email``` eg ```johndoe@example.com```
+```email```
 
-```password eg ```1234```
+```password```
 
 **Optional parameters**
 
@@ -44,9 +44,9 @@ Status code : ```200```
 
 ## 2. Endpoint
 
-```tokens```
+```tokens``` (Endpoint)
 
-```GET```
+```GET``` (Method)
 
 Gets a specific token
 
@@ -77,9 +77,9 @@ Status Code: ```200```
 
 ## 3. Endpoint
 
-```tokens```
+```tokens``` (Endpoint)
 
-```PUT```
+```PUT``` (Method)
 
 Extends the time that a token is valid or refreshes a token
 
@@ -93,7 +93,7 @@ Extends the time that a token is valid or refreshes a token
 
 ```extend``` with a boolean value of ```true```
 
-**Optinal Parameters**
+**Optional Parameters**
 
 ```NONE```
 
@@ -108,9 +108,9 @@ Status Code: ```200```
 
 ## 4. Endpoint
 
-```tokens```
+```tokens``` (Endpoint)
 
-```DELETE```
+```DELETE``` (Method)
 
 Destroys user token which consequently destroys a user session
 
@@ -135,3 +135,5 @@ Status Code: ```200```
     "Message": "successfuly deleted"
 }
 ```
+
+[Next Users](Users)

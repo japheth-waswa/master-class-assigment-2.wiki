@@ -1,12 +1,12 @@
-##Introduction
+## Introduction
 
 This API Endpoint creates,updates and deletes system users.
 
 ## 1. Endpoint
 
-```users```
+```users``` (Endpoint)
 
-```POst```
+```POst``` (Method)
 
 Creates a user
 
@@ -40,9 +40,9 @@ Status code : ```200```
 
 ## 2. Endpoint
 
-```users```
+```users``` (Endpoint)
 
-```GET```
+```GET``` (Method)
 
 Gets a specific user's details.
 
@@ -73,9 +73,9 @@ Status code : ```200```
 
 ## 3. Endpoint
 
-```users```
+```users``` (Endpoint)
 
-```PUT```
+```PUT``` (Method)
 
 Updates user details
 
@@ -106,9 +106,9 @@ Status code : ```200```
 
 ## 4. Endpoint
 
-```users```
+```users``` (Endpoint)
 
-```delete```
+```delete``` (Method)
 
 Deletes a user
 
