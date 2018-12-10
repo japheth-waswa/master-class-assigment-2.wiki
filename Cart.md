@@ -74,7 +74,7 @@ Increments quantity of item in cart or deletes an item from the cart.
 
 **Required Parameters**
 
-```email``
+```email```
 
 ```productId```
 
@@ -86,7 +86,7 @@ Increments quantity of item in cart or deletes an item from the cart.
 
 **Optional Parameters**
 
-```NONE``
+```NONE```
 
 **Request Success**
 
