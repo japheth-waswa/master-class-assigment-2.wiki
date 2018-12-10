@@ -27,27 +27,37 @@ Returns all menu items
 Status code: ```200```
 
 ```javascript
-[
-    {
+{
+    "1-2-3-4-5": {
         "productid": "1-2-3-4-5",
-        "productname": "French Bed Pizza"
+        "productname": "French Bed Pizza",
+        "price": 300,
+        "currency": "kes"
     },
-    {
+    "2-3-4-5-1": {
         "productid": "2-3-4-5-1",
-        "productname": "Baked Ziti Pizza"
+        "productname": "Baked Ziti Pizza",
+        "price": 500,
+        "currency": "kes"
     },
-    {
+    "3-4-5-1-2": {
         "productid": "3-4-5-1-2",
-        "productname": "Grandma Slice Pizza"
+        "productname": "Grandma Slice Pizza",
+        "price": 100,
+        "currency": "kes"
     },
-    {
+    "4-5-1-2-3": {
         "productid": "4-5-1-2-3",
-        "productname": "New York Slice Pizza"
+        "productname": "New York Slice Pizza",
+        "price": 4500,
+        "currency": "kes"
     },
-    {
+    "5-1-2-3-4": {
         "productid": "5-1-2-3-4",
-        "productname": "Chicago Pizza"
+        "productname": "Chicago Pizza",
+        "price": 900,
+        "currency": "kes"
     }
-]
+}
 ```
 
