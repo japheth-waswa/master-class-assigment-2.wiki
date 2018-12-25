@@ -198,6 +198,7 @@ Status code: ```200```
 
 ```javascript
 {}
+```
 
 
 [Next Checkout](Checkout)
